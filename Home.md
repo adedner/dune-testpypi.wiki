@@ -10,7 +10,7 @@ This action installs the dune packages from pypi and runs the fem tutorial (see 
 2. **packaging.yml** (only manually)
 This action clones a set of dune modules, runs 'dunepackaging.py' to build distributions. These are then tested as above (test job code in workflow is duplicated). If the test succeed the packages are uploaded to testpypi by default but that can be changed by changing the default 'testpypi' to 'pypi' for the 'upload' variable.
 
-**Todo**: possibly the packages should be uploaded to testpypi in any case even if the tests fail since that could make it easier to debug the issue.
+**Note**: the packages used for testing are available for download from the github action. If a package fails this can be used locally to test the packages.
 
 ## Todo:
 
