@@ -15,3 +15,7 @@ This action clones a set of dune modules, runs 'dunepackaging.py' to build distr
 ## Todo:
 
 1. If possible we should remove the code duplication between the workflow files - perhaps using a single script instead of individual job steps is better. 
+
+2. Should the package upload to pypi be done each night to provide a nightly snapshot (assuming the tests succeed).
+
+3. Provide an option to upload additional packages by providing a variable to the **packaging.yml**. This can be triggered manually and a package name provided. Of course then dune-fem's tutorial is not tested but a tutorial available for that module. That workflow file could then also be easily copied into another repository and the default for that variable set to this one module. This would provide an easy automatic packaging approach for other modules.
